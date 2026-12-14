@@ -7,6 +7,8 @@ HTML_DIR = "."
 HEADER_FILE = "header.txt"
 FOOTER_FILE = "footer.txt"
 BACKUP_SUFFIX = ".bak"
+BACKUP_DIR = "bac"
+EXCLUDED_PREFIXES = ("eng_",)
 
 
 def read_file(path, tag_name):
@@ -23,7 +25,9 @@ def read_file(path, tag_name):
 
 def backup_path(path):
     ts = datetime.datetime.now().strftime("%Y%m%d%H%M%S")
-    return f"{path}{BACKUP_SUFFIX}.{ts}"
+    filename = os.path.basename(path) + f"{BACKUP_SUFFIX}.{ts}"
+    os.makedirs(BACKUP_DIR, exist_ok=True)
+    return os.path.join(BACKUP_DIR, filename)
 
 
 def replace_block(txt, tag, replacement):
@@ -67,6 +71,7 @@ def main():
         f
         for f in os.listdir(HTML_DIR)
         if f.lower().endswith(".html") and os.path.isfile(os.path.join(HTML_DIR, f))
+        and not f.lower().startswith(EXCLUDED_PREFIXES)
     ]
 
     if not files:
