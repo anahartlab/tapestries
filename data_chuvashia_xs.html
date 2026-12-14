@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>На складе — XS ДО 1990 — ANAHART</title>
+  <link href="nicepage.css" media="screen" rel="stylesheet">
+  <link href="index.css" media="screen" rel="stylesheet">
+  <script class="u-script" defer src="jquery.js" type="text/javascript"></script>
+  <script class="u-script" defer src="nicepage.js" type="text/javascript"></script>
+  <link href="images/favicon.jpeg" rel="icon">
+
+  <style>
+    .menu-grid {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      padding: 30px 16px;
+    }
+    .menu-grid h1 {
+      margin: 0 0 24px;
+      text-align: center;
+    }
+    .menu-card {
+      box-sizing: border-box;
+      width: min(560px, 100%);
+      min-height: 60px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      text-align: center;
+    }
+    .menu-card a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .inventory {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 16px;
+    }
+    .product-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 28px;
+      align-items: center;
+      padding: 28px 0;
+      border-bottom: 1px solid #ccc;
+    }
+    .product-gallery {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+    }
+    .product-gallery figure {
+      flex: 0 0 100%;
+      margin: 0;
+      scroll-snap-align: center;
+    }
+    .product-gallery img {
+      display: block;
+      width: 100%;
+      max-height: 480px;
+      object-fit: contain;
+    }
+    .product-info {
+      text-align: center;
+    }
+    .product-description {
+      text-align: left;
+      white-space: pre-line;
+    }
+    .payment-button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 24px;
+      border-radius: 100px;
+      background: #478ac9;
+      color: #fff;
+      text-decoration: none;
+    }
+    @media (max-width: 700px) {
+      .product-card {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+    }
+  </style>
+
+</head>
+<body class="u-body u-xl-mode" data-lang="ru" data-path-to-root="./">
+<header class="u-clearfix u-grey-80 u-header u-header" id="header">
+  <div class="u-clearfix u-sheet u-valign-middle-lg u-valign-middle-md u-valign-middle-sm u-sheet-1">
+    <!-- Логотип -->
+    <a href="https://anahartlab.github.io/main.html" class="u-image u-logo u-image-1" data-image-width="1574" data-image-height="483">
+      <img src="images/logoanahartclear.png" class="u-logo-image u-logo-image-1" title="Главная">
+    </a>
+
+    <!-- Меню -->
+    <nav class="u-menu u-menu-one-level u-offcanvas u-menu-1" role="navigation">
+      <div class="menu-collapse" style="font-size: 1.125rem; letter-spacing: 0px;">
+        <a class="u-button-style u-custom-left-right-menu-spacing u-custom-padding-bottom u-custom-top-bottom-menu-spacing u-hamburger-link u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base"
+          href="#" tabindex="-1" aria-label="Open menu" aria-controls="4922">
+          <svg class="u-svg-link" viewBox="0 0 24 24">
+            <use xlink:href="#svg-d90b"></use>
+          </svg>
+          <svg class="u-svg-content" version="1.1" id="svg-d90b" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+            <g>
+              <rect y="1" width="16" height="2"></rect>
+              <rect y="7" width="16" height="2"></rect>
+              <rect y="13" width="16" height="2"></rect>
+            </g>
+          </svg>
+        </a>
+      </div>
+      <div class="u-custom-menu u-nav-container">
+        <ul class="u-custom-font u-heading-font u-nav u-unstyled u-nav-1" role="menubar">
+          <li class="u-nav-item"><a class="u-button-style u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base" href="https://anahartlab.github.io/main.html" style="padding: 10px 28px;">ГЛАВНАЯ</a></li>
+          <li class="u-nav-item"><a class="u-button-style u-nav-link" href="https://anahartlab.github.io/originals/" style="padding: 10px 28px;">КАРТИНЫ</a></li>
+          <li class="u-nav-item"><a class="u-button-style u-nav-link" href="https://anahartlab.github.io/pics.html" style="padding: 10px 28px;">ПОЛОТНА</a></li>
+          <li class="u-nav-item"><a class="u-button-style u-nav-link" href="https://anahartlab.github.io/sale.html" style="padding: 10px 28px;">СКИДКИ</a></li>
+          <li class="u-nav-item"><a class="u-button-style u-nav-link" href="https://anahartlab.github.io/maroc.html" style="padding: 10px 28px;">СУМКИ</a></li>
+
+        </ul>
+      </div>
+      <div class="u-custom-menu u-nav-container-collapse" id="4922" role="region" aria-label="Menu panel">
+        <div class="u-black u-container-style u-inner-container-layout u-opacity u-opacity-95 u-sidenav">
+          <div class="u-inner-container-layout u-sidenav-overflow">
+            <div class="u-menu-close" tabindex="-1" aria-label="Close menu"></div>
+            <ul class="u-align-center-lg u-align-center-md u-align-center-sm u-align-center-xl u-align-right-xs u-custom-font u-heading-font u-nav u-popupmenu-items u-unstyled u-nav-2" role="menubar">
+              <li class="u-nav-item"><a class="u-button-style u-nav-link" href="https://anahartlab.github.io/main.html">ГЛАВНАЯ</a></li>
+              <li class="u-nav-item"><a class="u-button-style u-nav-link" href="https://anahartlab.github.io/originals/">КАРТИНЫ</a></li>
+              <li class="u-nav-item"><a class="u-button-style u-nav-link" href="https://anahartlab.github.io/pics.html">ПОЛОТНА</a></li>
+              <li class="u-nav-item"><a class="u-button-style u-nav-link" href="https://anahartlab.github.io/sale.html">СКИДКИ</a></li>
+              <li class="u-nav-item"><a class="u-button-style u-nav-link" href="https://anahartlab.github.io/maroc.html">СУМКИ</a></li>
+
+            </ul>
+          </div>
+        </div>
+        <div class="u-menu-overlay u-opacity u-opacity-var u-palette-2-light-3" style="--opacity: 0.36;"></div>
+      </div>
+    </nav>
+  </div>
+</header>
+<main class="inventory" aria-label="XS ДО 1990">
+<section class="product-card" id="budd_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Будда.">
+      <figure><img src="images/BUDDHA/main.jpeg" alt="Будда."></figure>
+      <figure><img src="images/BUDDHA/buddha_0.jpeg" alt="Будда."></figure>
+      <figure><img src="images/BUDDHA/buddha_1.jpeg" alt="Будда."></figure>
+      <figure><img src="images/BUDDHA/buddha_10.jpeg" alt="Будда."></figure>
+      <figure><img src="images/BUDDHA/buddha_13.jpeg" alt="Будда."></figure>
+      <figure><img src="images/BUDDHA/buddha_14.jpeg" alt="Будда."></figure>
+      <figure><img src="images/BUDDHA/buddha_15.jpeg" alt="Будда."></figure>
+      <figure><img src="images/BUDDHA/buddha_16.jpeg" alt="Будда."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Будда.</h2>
+    <p class="product-description">Флуоресцентное полотно с Буддой — это живое отражение внутреннего спокойствия. Его светящееся лицо словно мерцает, создавая атмосферу умиротворения. Яркие, насыщенные цвета и плавные линии в композиции передают динамику и магию момента, наполняя пространство энергией и светом. Это не просто картина, а источник вдохновения, который приглашает остановиться и задуматься о гармонии.</p>
+    <p>В НАЛИЧИИ: 1шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="shiv_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Шива и Шакти.">
+      <figure><img src="images/SHIVA AND SHAKTI/main.jpeg" alt="Шива и Шакти."></figure>
+      <figure><img src="images/SHIVA AND SHAKTI/ardhanarishvara_0.jpeg" alt="Шива и Шакти."></figure>
+      <figure><img src="images/SHIVA AND SHAKTI/ardhanarishvara_1.jpeg" alt="Шива и Шакти."></figure>
+      <figure><img src="images/SHIVA AND SHAKTI/ardhanarishvara_10.jpeg" alt="Шива и Шакти."></figure>
+      <figure><img src="images/SHIVA AND SHAKTI/ardhanarishvara_11.jpeg" alt="Шива и Шакти."></figure>
+      <figure><img src="images/SHIVA AND SHAKTI/ardhanarishvara_12.jpeg" alt="Шива и Шакти."></figure>
+      <figure><img src="images/SHIVA AND SHAKTI/ardhanarishvara_13.jpeg" alt="Шива и Шакти."></figure>
+      <figure><img src="images/SHIVA AND SHAKTI/ardhanarishvara_2.jpeg" alt="Шива и Шакти."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Шива и Шакти.</h2>
+    <p class="product-description">Это флуоресцентное полотно — загадочный танец Шивы и Шакти, где неоновые цвета словно дышат. Ультрафиолет пробуждает детали, создавая сюрреалистичное ощущение гармонии и магии, которое захватывает дух.</p>
+    <p>В НАЛИЧИИ: 1шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="nris_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Нрисимха Дев.">
+      <figure><img src="images/NRISIMHA/main.jpeg" alt="Нрисимха Дев."></figure>
+      <figure><img src="images/NRISIMHA/narasimha_0.jpeg" alt="Нрисимха Дев."></figure>
+      <figure><img src="images/NRISIMHA/narasimha_1.jpeg" alt="Нрисимха Дев."></figure>
+      <figure><img src="images/NRISIMHA/narasimha_10.jpeg" alt="Нрисимха Дев."></figure>
+      <figure><img src="images/NRISIMHA/narasimha_11.jpeg" alt="Нрисимха Дев."></figure>
+      <figure><img src="images/NRISIMHA/narasimha_12.jpeg" alt="Нрисимха Дев."></figure>
+      <figure><img src="images/NRISIMHA/narasimha_13.jpeg" alt="Нрисимха Дев."></figure>
+      <figure><img src="images/NRISIMHA/narasimha_14.jpeg" alt="Нрисимха Дев."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Нрисимха Дев.</h2>
+    <p class="product-description">Флуоресцентное полотно Нарисимха Дев словно оживает, вырываясь из тьмы. Яркие ультрафиолетовые цвета создают магию света, а динамичные линии наполняют пространство энергией и вдохновением. Каждый штрих — это ощущение движения, пробуждая дух смелости и освобождения.</p>
+    <p>В НАЛИЧИИ: 2шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="sara_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Сарасвати.">
+      <figure><img src="images/SARASVATI/main.jpeg" alt="Сарасвати."></figure>
+      <figure><img src="images/SARASVATI/sarasvatii_0.jpeg" alt="Сарасвати."></figure>
+      <figure><img src="images/SARASVATI/sarasvatii_1.jpeg" alt="Сарасвати."></figure>
+      <figure><img src="images/SARASVATI/sarasvatii_10.jpeg" alt="Сарасвати."></figure>
+      <figure><img src="images/SARASVATI/sarasvatii_11.jpeg" alt="Сарасвати."></figure>
+      <figure><img src="images/SARASVATI/sarasvatii_12.jpeg" alt="Сарасвати."></figure>
+      <figure><img src="images/SARASVATI/sarasvatii_13.jpeg" alt="Сарасвати."></figure>
+      <figure><img src="images/SARASVATI/sarasvatii_14.jpeg" alt="Сарасвати."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Сарасвати.</h2>
+    <p class="product-description">На флуоресцентном полотне Сарасвати светит яркость идей, словно из бездны фантазий. Неоновые цвета и живые линии словно закручивают в вихре вдохновения, наполняя пространство уникальной энергией. Это не просто картина, а магнетическая искра, которая пробуждает креативность и наполняет каждый уголок жизни светом.</p>
+    <p>В НАЛИЧИИ: 1шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="hanu_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Хануман.">
+      <figure><img src="images/HANUMAN/main.jpeg" alt="Хануман."></figure>
+      <figure><img src="images/HANUMAN/hanuman_0.jpeg" alt="Хануман."></figure>
+      <figure><img src="images/HANUMAN/hanuman_1.jpeg" alt="Хануман."></figure>
+      <figure><img src="images/HANUMAN/hanuman_10.jpeg" alt="Хануман."></figure>
+      <figure><img src="images/HANUMAN/hanuman_11.jpeg" alt="Хануман."></figure>
+      <figure><img src="images/HANUMAN/hanuman_12.jpeg" alt="Хануман."></figure>
+      <figure><img src="images/HANUMAN/hanuman_13.jpeg" alt="Хануман."></figure>
+      <figure><img src="images/HANUMAN/hanuman_14.jpeg" alt="Хануман."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Хануман.</h2>
+    <p class="product-description">Флуоресцентное полотно с Хануманом — это яркий калейдоскоп неоновых оттенков, где каждая линия словно дышит. Сюрреалистическая динамика и ультрафиолетовое свечение создают магическую атмосферу, наполняя пространство энергией и эмоциями.</p>
+    <p>В НАЛИЧИИ: 2шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="owls_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Совы Горизонтальные.">
+      <figure><img src="images/OWLS GORIZONT/main.jpg" alt="Совы Горизонтальные."></figure>
+      <figure><img src="images/OWLS GORIZONT/owls_horizont_0.jpeg" alt="Совы Горизонтальные."></figure>
+      <figure><img src="images/OWLS GORIZONT/owls_horizont_1.jpeg" alt="Совы Горизонтальные."></figure>
+      <figure><img src="images/OWLS GORIZONT/owls_horizont_2.jpeg" alt="Совы Горизонтальные."></figure>
+      <figure><img src="images/OWLS GORIZONT/owls_horizont_4.jpeg" alt="Совы Горизонтальные."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Совы Горизонтальные.</h2>
+    <p class="product-description">Флуоресцентное полотно «Совы Горизонтальные» погружает в мир ночной магии. Яркие неоновые цвета создают впечатление полета, а сверкающие глаза сов манят в неизведанное. Синтетический шелк под ультрафиолетом превращает пространство в волшебную радугу, наполняя его динамикой и загадкой.</p>
+    <p>В НАЛИЧИИ: 2шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="vert_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Вертикальные Совы.">
+      <figure><img src="images/VERTICAL OWLS/main.jpeg" alt="Вертикальные Совы."></figure>
+      <figure><img src="images/VERTICAL OWLS/owls_vertical_0.jpeg" alt="Вертикальные Совы."></figure>
+      <figure><img src="images/VERTICAL OWLS/owls_vertical_10.jpeg" alt="Вертикальные Совы."></figure>
+      <figure><img src="images/VERTICAL OWLS/owls_vertical_11.jpeg" alt="Вертикальные Совы."></figure>
+      <figure><img src="images/VERTICAL OWLS/owls_vertical_12.jpeg" alt="Вертикальные Совы."></figure>
+      <figure><img src="images/VERTICAL OWLS/owls_vertical_13.jpeg" alt="Вертикальные Совы."></figure>
+      <figure><img src="images/VERTICAL OWLS/owls_vertical_14.jpeg" alt="Вертикальные Совы."></figure>
+      <figure><img src="images/VERTICAL OWLS/owls_vertical_15.jpeg" alt="Вертикальные Совы."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Вертикальные Совы.</h2>
+    <p class="product-description">&quot;Совы Вертикальные&quot; — завораживающее флуоресцентное полотно, где каждую сову обрамляет неоновый свет. Вертикальная динамика создает эффект полета, а яркие цвета наполняют пространство энергетикой ночи. Ультрафиолетовое свечение добавляет таинственности, приглашая погрузиться в мир, где мудрость сов становится источником вдохновения.</p>
+    <p>В НАЛИЧИИ: 4шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="drea_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Совы Ловцы Снов.">
+      <figure><img src="images/DREAMCATCHERS/main.jpeg" alt="Совы Ловцы Снов."></figure>
+      <figure><img src="images/DREAMCATCHERS/dreamcatchers_owls_16.jpeg" alt="Совы Ловцы Снов."></figure>
+      <figure><img src="images/DREAMCATCHERS/dreamcatchers_owls_17.jpeg" alt="Совы Ловцы Снов."></figure>
+      <figure><img src="images/DREAMCATCHERS/dreamcatchers_owls_18.jpeg" alt="Совы Ловцы Снов."></figure>
+      <figure><img src="images/DREAMCATCHERS/dreamcatchers_owls_19.jpeg" alt="Совы Ловцы Снов."></figure>
+      <figure><img src="images/DREAMCATCHERS/dreamcatchers_owls_20.jpeg" alt="Совы Ловцы Снов."></figure>
+      <figure><img src="images/DREAMCATCHERS/dreamcatchers_owls_21.jpeg" alt="Совы Ловцы Снов."></figure>
+      <figure><img src="images/DREAMCATCHERS/dreamcatchers_owls_22.jpeg" alt="Совы Ловцы Снов."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Совы Ловцы Снов.</h2>
+    <p class="product-description">«Совиный эскиз» — это магия в каждом штрихе. Неоновые совы, как тайные стражи, сверкают в темноте, погружая в мир волшебного сюрреализма.</p>
+    <p>В НАЛИЧИИ: 2шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="feni_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Сказочный Феникс.">
+      <figure><img src="images/FENIX/main.jpg" alt="Сказочный Феникс."></figure>
+      <figure><img src="images/FENIX/fenix_1.jpg" alt="Сказочный Феникс."></figure>
+      <figure><img src="images/FENIX/fenix_2.jpg" alt="Сказочный Феникс."></figure>
+      <figure><img src="images/FENIX/fenix_3.jpg" alt="Сказочный Феникс."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Сказочный Феникс.</h2>
+    <p class="product-description">На флуоресцентном полотне Птица Феникс сверкает, как молния в ночи. Синий и огненно-красный танцуют в контрасте, создавая волшебный эффект. Эфемерные линии дарят ощущение свободы, а текстура синтетического шелка усиливает глубину. Под ультрафиолетом картина оживает, наполняя пространство магией и вдохновением.</p>
+    <p>В НАЛИЧИИ: 2шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="drag_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Сказки Драконов.">
+      <figure><img src="images/DRAGON TALES/main.jpeg" alt="Сказки Драконов."></figure>
+      <figure><img src="images/DRAGON TALES/dragon_0.jpeg" alt="Сказки Драконов."></figure>
+      <figure><img src="images/DRAGON TALES/dragon_1.jpeg" alt="Сказки Драконов."></figure>
+      <figure><img src="images/DRAGON TALES/dragon_10.jpeg" alt="Сказки Драконов."></figure>
+      <figure><img src="images/DRAGON TALES/dragon_11.jpeg" alt="Сказки Драконов."></figure>
+      <figure><img src="images/DRAGON TALES/dragon_12.jpeg" alt="Сказки Драконов."></figure>
+      <figure><img src="images/DRAGON TALES/dragon_13.jpeg" alt="Сказки Драконов."></figure>
+      <figure><img src="images/DRAGON TALES/dragon_14.jpeg" alt="Сказки Драконов."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Сказки Драконов.</h2>
+    <p class="product-description">Полотно «Драконьи сказки» оживает в ультрафиолетовом свете, погружая в мир магии. Яркие неоновые оттенки и сюрреалистичные формы создают атмосферу волшебства и динамики, будто драконы танцуют в воздухе, наполняя пространство энергией и загадкой.</p>
+    <p>В НАЛИЧИИ: 4шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="dark_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Тёмный Лес.">
+      <figure><img src="images/DARK FOR REST/main.jpeg" alt="Тёмный Лес."></figure>
+      <figure><img src="images/DARK FOR REST/dark_0.jpeg" alt="Тёмный Лес."></figure>
+      <figure><img src="images/DARK FOR REST/dark_1.jpeg" alt="Тёмный Лес."></figure>
+      <figure><img src="images/DARK FOR REST/dark_2.jpeg" alt="Тёмный Лес."></figure>
+      <figure><img src="images/DARK FOR REST/dark_3.jpeg" alt="Тёмный Лес."></figure>
+      <figure><img src="images/DARK FOR REST/dark_5.jpeg" alt="Тёмный Лес."></figure>
+      <figure><img src="images/DARK FOR REST/dark_6.jpeg" alt="Тёмный Лес."></figure>
+      <figure><img src="images/DARK FOR REST/darkforest_0.jpeg" alt="Тёмный Лес."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Тёмный Лес.</h2>
+    <p class="product-description">Флуоресцентное полотно открывает тайный лес, где деревья шепчут. Под ультрафиолетом изумрудно-синие оттенки пульсируют, создавая живую динамику и магию.</p>
+    <p>В НАЛИЧИИ: 5шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="team_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Чайный Мастер.">
+      <figure><img src="images/TEA MASTER/main.jpeg" alt="Чайный Мастер."></figure>
+      <figure><img src="images/TEA MASTER/tea_maroc_0.jpeg" alt="Чайный Мастер."></figure>
+      <figure><img src="images/TEA MASTER/tea_maroc_1.jpeg" alt="Чайный Мастер."></figure>
+      <figure><img src="images/TEA MASTER/tea_maroc_10.jpeg" alt="Чайный Мастер."></figure>
+      <figure><img src="images/TEA MASTER/tea_maroc_11.jpeg" alt="Чайный Мастер."></figure>
+      <figure><img src="images/TEA MASTER/tea_maroc_13.jpeg" alt="Чайный Мастер."></figure>
+      <figure><img src="images/TEA MASTER/tea_maroc_14.jpeg" alt="Чайный Мастер."></figure>
+      <figure><img src="images/TEA MASTER/tea_maroc_15.jpeg" alt="Чайный Мастер."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Чайный Мастер.</h2>
+    <p class="product-description">Флуоресцентное полотно «Чайная Церемония» — это волшебный переплет синего и розового, где каждый штрих дышит восточной философией. Под ультрафиолетом картина мерцает, погружая в атмосферу спокойствия и мечты.</p>
+    <p>В НАЛИЧИИ: 4шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="alch_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Трилогия Алхимия. Полная версия.">
+      <figure><img src="images/ALCHEMY/main.jpg" alt="Трилогия Алхимия. Полная версия."></figure>
+      <figure><img src="images/ALCHEMY/alchemy_0.jpg" alt="Трилогия Алхимия. Полная версия."></figure>
+      <figure><img src="images/ALCHEMY/alchemy_1.jpg" alt="Трилогия Алхимия. Полная версия."></figure>
+      <figure><img src="images/ALCHEMY/alchemy_2.jpg" alt="Трилогия Алхимия. Полная версия."></figure>
+      <figure><img src="images/ALCHEMY/alchemy_5.jpeg" alt="Трилогия Алхимия. Полная версия."></figure>
+      <figure><img src="images/ALCHEMY/alchemy_6.jpeg" alt="Трилогия Алхимия. Полная версия."></figure>
+      <figure><img src="images/ALCHEMY/alchemy_7.jpeg" alt="Трилогия Алхимия. Полная версия."></figure>
+      <figure><img src="images/ALCHEMY/alchemy_8.jpeg" alt="Трилогия Алхимия. Полная версия."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Трилогия Алхимия. Полная версия.</h2>
+    <p class="product-description">Флуоресцентное полотно &quot;Трилогия Алхимия&quot; — это вихрь лимонных и индиговых оттенков, где каждая линия пульсирует энергией. При ультрафиолете оно оживает, наполняя пространство волшебным светом и унося в мир сюрреалистических фантазий.</p>
+    <p>В НАЛИЧИИ: 2шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="cosm_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Слёт Космических Монахов.">
+      <figure><img src="images/COSMIC MONKS/main.jpeg" alt="Слёт Космических Монахов."></figure>
+      <figure><img src="images/COSMIC MONKS/cosmic_monk_0.jpeg" alt="Слёт Космических Монахов."></figure>
+      <figure><img src="images/COSMIC MONKS/cosmic_monk_1.jpeg" alt="Слёт Космических Монахов."></figure>
+      <figure><img src="images/COSMIC MONKS/cosmic_monk_2.jpeg" alt="Слёт Космических Монахов."></figure>
+      <figure><img src="images/COSMIC MONKS/cosmic_monk_3.jpeg" alt="Слёт Космических Монахов."></figure>
+      <figure><img src="images/COSMIC MONKS/cosmic_monk_4.jpeg" alt="Слёт Космических Монахов."></figure>
+      <figure><img src="images/COSMIC MONKS/cosmic_monk_5.jpeg" alt="Слёт Космических Монахов."></figure>
+      <figure><img src="images/COSMIC MONKS/cosmic_monk_6.jpeg" alt="Слёт Космических Монахов."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Слёт Космических Монахов.</h2>
+    <p class="product-description">Флуоресцентное полотно &quot;Слет Космических Монахов&quot; — это взрыв неоновых красок, где космос и дух сливаются в танце. Персонажи, как звёздные кометы, создают ощущение полёта и свободы. Ультрафиолетовое свечение наполняет пространство магией, превращая каждую деталь в живое чудо. Это полотно станет ярким акцентом вашего интерьера, вдохновляя на мечты и приключения.</p>
+    <p>В НАЛИЧИИ: 3шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="acid_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Визионерское Видение.">
+      <figure><img src="images/ACID VISION/main.jpeg" alt="Визионерское Видение."></figure>
+      <figure><img src="images/ACID VISION/acidvision_0.jpeg" alt="Визионерское Видение."></figure>
+      <figure><img src="images/ACID VISION/acidvision_1.jpeg" alt="Визионерское Видение."></figure>
+      <figure><img src="images/ACID VISION/acidvision_2.jpeg" alt="Визионерское Видение."></figure>
+      <figure><img src="images/ACID VISION/acidvision_3.jpeg" alt="Визионерское Видение."></figure>
+      <figure><img src="images/ACID VISION/acidvision_4.jpeg" alt="Визионерское Видение."></figure>
+      <figure><img src="images/ACID VISION/acidvision_5.jpeg" alt="Визионерское Видение."></figure>
+      <figure><img src="images/ACID VISION/acvision_0.jpeg" alt="Визионерское Видение."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Визионерское Видение.</h2>
+    <p class="product-description">Погрузитесь в мир, где сакральные символы и неоновые оттенки создают уникальный танец. Это полотно, словно светящийся портал, наполняет пространство энергией мечты и сюрреализма, приглашая вас в бесконечное путешествие!</p>
+    <p>В НАЛИЧИИ: 1шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="sant_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Мать Природа.">
+      <figure><img src="images/SANTA MADRE/main.jpeg" alt="Мать Природа."></figure>
+      <figure><img src="images/SANTA MADRE/santamadre_1.jpeg" alt="Мать Природа."></figure>
+      <figure><img src="images/SANTA MADRE/santamadre_2.jpg" alt="Мать Природа."></figure>
+      <figure><img src="images/SANTA MADRE/santamadre_3.jpeg" alt="Мать Природа."></figure>
+      <figure><img src="images/SANTA MADRE/santamadre_4.jpeg" alt="Мать Природа."></figure>
+      <figure><img src="images/SANTA MADRE/santamadre_5.jpg" alt="Мать Природа."></figure>
+      <figure><img src="images/SANTA MADRE/santamadre_6.jpg" alt="Мать Природа."></figure>
+      <figure><img src="images/SANTA MADRE/santamadre_7.jpg" alt="Мать Природа."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Мать Природа.</h2>
+    <p class="product-description">Флуоресцентное полотно &quot;Мать Природа&quot; — это яркий диалог природы и города. Неоновые цвета искрятся, словно живые, настраивая на волну динамики и креатива. Каждая деталь излучает энергию, наполняя пространство ощущением бесконечности и вдохновения.</p>
+    <p>В НАЛИЧИИ: 1шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="astr_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Астральная и Сакральная Геометрия.">
+      <figure><img src="images/ASTRAL GEOMETRY/main.jpeg" alt="Астральная и Сакральная Геометрия."></figure>
+      <figure><img src="images/ASTRAL GEOMETRY/astral_0.jpeg" alt="Астральная и Сакральная Геометрия."></figure>
+      <figure><img src="images/ASTRAL GEOMETRY/astral_1.jpeg" alt="Астральная и Сакральная Геометрия."></figure>
+      <figure><img src="images/ASTRAL GEOMETRY/astral_10.jpeg" alt="Астральная и Сакральная Геометрия."></figure>
+      <figure><img src="images/ASTRAL GEOMETRY/astral_11.jpeg" alt="Астральная и Сакральная Геометрия."></figure>
+      <figure><img src="images/ASTRAL GEOMETRY/astral_12.jpeg" alt="Астральная и Сакральная Геометрия."></figure>
+      <figure><img src="images/ASTRAL GEOMETRY/astral_13.jpeg" alt="Астральная и Сакральная Геометрия."></figure>
+      <figure><img src="images/ASTRAL GEOMETRY/astral_14.jpeg" alt="Астральная и Сакральная Геометрия."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Астральная и Сакральная Геометрия.</h2>
+    <p class="product-description">«Астральная Геометрия» — это волшебство линий и форм, где ультрафиолетовые отблески создают атмосферу загадки. Каждое прикосновение света оживляет сюрреалистичный мир, наполняя ваше пространство энергией и вдохновением.</p>
+    <p>В НАЛИЧИИ: 1шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="frac_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Фрактальные Пчелы.">
+      <figure><img src="images/FRACTAL BEE/main.jpeg" alt="Фрактальные Пчелы."></figure>
+      <figure><img src="images/FRACTAL BEE/fractal_bee_0.jpeg" alt="Фрактальные Пчелы."></figure>
+      <figure><img src="images/FRACTAL BEE/fractal_bee_1.jpeg" alt="Фрактальные Пчелы."></figure>
+      <figure><img src="images/FRACTAL BEE/fractal_bee_10.jpeg" alt="Фрактальные Пчелы."></figure>
+      <figure><img src="images/FRACTAL BEE/fractal_bee_11.jpeg" alt="Фрактальные Пчелы."></figure>
+      <figure><img src="images/FRACTAL BEE/fractal_bee_12.jpeg" alt="Фрактальные Пчелы."></figure>
+      <figure><img src="images/FRACTAL BEE/fractal_bee_13.jpeg" alt="Фрактальные Пчелы."></figure>
+      <figure><img src="images/FRACTAL BEE/fractal_bee_14.jpeg" alt="Фрактальные Пчелы."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Фрактальные Пчелы.</h2>
+    <p class="product-description">«Фрактальные Пчелы» — это неоновая мечта, где свет и форма танцуют в бесконечном ритме. Каждый фрактал будто шепчет о волшебстве, завлекая в свои тайные глубины.</p>
+    <p>В НАЛИЧИИ: 5шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="roya_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Королевская Кобра.">
+      <figure><img src="images/ROYAL COBRA/main.jpg" alt="Королевская Кобра."></figure>
+      <figure><img src="images/ROYAL COBRA/royal_0.jpeg" alt="Королевская Кобра."></figure>
+      <figure><img src="images/ROYAL COBRA/royal_1.jpeg" alt="Королевская Кобра."></figure>
+      <figure><img src="images/ROYAL COBRA/royal_2.jpeg" alt="Королевская Кобра."></figure>
+      <figure><img src="images/ROYAL COBRA/royal_3.jpeg" alt="Королевская Кобра."></figure>
+      <figure><img src="images/ROYAL COBRA/royal_cobra_0.jpg" alt="Королевская Кобра."></figure>
+      <figure><img src="images/ROYAL COBRA/royal_cobra_1.jpeg" alt="Королевская Кобра."></figure>
+      <figure><img src="images/ROYAL COBRA/royal_cobra_10.jpeg" alt="Королевская Кобра."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Королевская Кобра.</h2>
+    <p class="product-description">Флуоресцентное полотно с королевской коброй, обвивающей знаки чистоты, словно пленяет взгляд. Яркие неоновые оттенки искрятся, наполняя пространство энергией и динамикой. Сюрреалистические формы и неожиданные линии провоцируют на размышления, открывая новые горизонты. Ультрафиолетовое свечение добавляет глубину, превращая арт-объект в источник вдохновения и свежести. Этот уникальный элемент интерьера создаёт атмосферу, полную жизни и волшебства.</p>
+    <p>В НАЛИЧИИ: 2шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="thai_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Тайский Чилл.">
+      <figure><img src="images/THAI CHILL/main.jpeg" alt="Тайский Чилл."></figure>
+      <figure><img src="images/THAI CHILL/thai_chill_1.jpeg" alt="Тайский Чилл."></figure>
+      <figure><img src="images/THAI CHILL/thai_chill_2.jpeg" alt="Тайский Чилл."></figure>
+      <figure><img src="images/THAI CHILL/thai_chill_3.jpg" alt="Тайский Чилл."></figure>
+      <figure><img src="images/THAI CHILL/thai_chill_4.jpeg" alt="Тайский Чилл."></figure>
+      <figure><img src="images/THAI CHILL/thai_chill_5.jpeg" alt="Тайский Чилл."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Тайский Чилл.</h2>
+    <p class="product-description">Полотно «Тайский чилл» — это волшебный калейдоскоп флуоресцентных красок, где неоновый свет обнимает каждую плавную линию. Оно дарит ощущение легкости и умиротворения, словно погружает в тропический рай, где каждый взгляд раскрывает новые грани гармонии и вдохновения.</p>
+    <p>В НАЛИЧИИ: 2шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="time_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Время Жечь!">
+      <figure><img src="images/TIME TO BURN/main.jpeg" alt="Время Жечь!"></figure>
+      <figure><img src="images/TIME TO BURN/time_0.jpeg" alt="Время Жечь!"></figure>
+      <figure><img src="images/TIME TO BURN/time_1.jpeg" alt="Время Жечь!"></figure>
+      <figure><img src="images/TIME TO BURN/time_3.jpeg" alt="Время Жечь!"></figure>
+      <figure><img src="images/TIME TO BURN/time_4.jpeg" alt="Время Жечь!"></figure>
+      <figure><img src="images/TIME TO BURN/time_420_0.jpeg" alt="Время Жечь!"></figure>
+      <figure><img src="images/TIME TO BURN/time_420_1.jpeg" alt="Время Жечь!"></figure>
+      <figure><img src="images/TIME TO BURN/time_420_2.jpeg" alt="Время Жечь!"></figure>
+  </div>
+  <div class="product-info">
+    <h2>Время Жечь!</h2>
+    <p class="product-description">Полотно «Время жечь» – это флуоресцентный вихрь, где часы танцуют в ярких, сверкающих цветах. Ультрафиолетовое свечение наполняет пространство динамикой и сюрреализмом, пробуждая в вас желание исследовать мир эмоций. Идеальный акцент для вашего интерьера, оно станет источником вдохновения и радости.</p>
+    <p>В НАЛИЧИИ: 2шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="harl_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Харли Куинн.">
+      <figure><img src="images/HARLY QUINN/main.jpg" alt="Харли Куинн."></figure>
+      <figure><img src="images/HARLY QUINN/harley_0.jpg" alt="Харли Куинн."></figure>
+      <figure><img src="images/HARLY QUINN/harley_1.jpg" alt="Харли Куинн."></figure>
+      <figure><img src="images/HARLY QUINN/harley_2.jpg" alt="Харли Куинн."></figure>
+      <figure><img src="images/HARLY QUINN/harley_3.jpg" alt="Харли Куинн."></figure>
+      <figure><img src="images/HARLY QUINN/harley_4.jpg" alt="Харли Куинн."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Харли Куинн.</h2>
+    <p class="product-description">Флуоресцентное полотно о Харли Куинн — это вихрь розовых и черных оттенков, живо передающих её дерзкий характер. При ультрафиолете оно искрится, погружая в сюрреалистичный мир, где фантазии становятся реальностью. Эта работа создаст заряд энергии в вашем пространстве, вдохновляя на смелые шаги.</p>
+    <p>В НАЛИЧИИ: 3шт.</p>
+    <p>XS - 75x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="fire_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Трилогия. Дух Огня. Часть первая.">
+      <figure><img src="images/FIRE/main.jpeg" alt="Трилогия. Дух Огня. Часть первая."></figure>
+      <figure><img src="images/FIRE/fire_0.jpeg" alt="Трилогия. Дух Огня. Часть первая."></figure>
+      <figure><img src="images/FIRE/fire_1.jpeg" alt="Трилогия. Дух Огня. Часть первая."></figure>
+      <figure><img src="images/FIRE/fire_2.jpeg" alt="Трилогия. Дух Огня. Часть первая."></figure>
+      <figure><img src="images/FIRE/fire_4.jpeg" alt="Трилогия. Дух Огня. Часть первая."></figure>
+      <figure><img src="images/FIRE/fire_5.jpeg" alt="Трилогия. Дух Огня. Часть первая."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Трилогия. Дух Огня. Часть первая.</h2>
+    <p class="product-description">Флуоресцентное полотно &quot;Трилогия. Дух Огня&quot; манит в мир ярких контрастов, где монах, словно живой пламень, вызывает внутренний жар размышлений. Ультрафиолетовые оттенки отражают глубину эмоций, пробуждая стремление к самопознанию и гармонии.</p>
+    <p>В НАЛИЧИИ: 5шт.</p>
+    <p>XS - 50x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="arch_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Трилогия. Архитектор. Часть вторая.">
+      <figure><img src="images/ARCHITECT/main.jpeg" alt="Трилогия. Архитектор. Часть вторая."></figure>
+      <figure><img src="images/ARCHITECT/architector_0.jpeg" alt="Трилогия. Архитектор. Часть вторая."></figure>
+      <figure><img src="images/ARCHITECT/architector_1.jpeg" alt="Трилогия. Архитектор. Часть вторая."></figure>
+      <figure><img src="images/ARCHITECT/architector_2.jpeg" alt="Трилогия. Архитектор. Часть вторая."></figure>
+      <figure><img src="images/ARCHITECT/architector_4.jpeg" alt="Трилогия. Архитектор. Часть вторая."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Трилогия. Архитектор. Часть вторая.</h2>
+    <p class="product-description">Флуоресцентное полотно «Трилогия» — это космическое путешествие в мир ярких неоновых снов. Каждый штрих искрится энергией, а под ультрафиолетом раскрывает тайные оттенки. Сюрреализм деталей вдохновляет на новые идеи, делая пространство живым и динамичным.</p>
+    <p>В НАЛИЧИИ: 5шт.</p>
+    <p>XS - 50x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="wate_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Трилогия. Дух Воды. Часть третья.">
+      <figure><img src="images/WATER/main.jpeg" alt="Трилогия. Дух Воды. Часть третья."></figure>
+      <figure><img src="images/WATER/water_1.jpeg" alt="Трилогия. Дух Воды. Часть третья."></figure>
+      <figure><img src="images/WATER/water_10.jpeg" alt="Трилогия. Дух Воды. Часть третья."></figure>
+      <figure><img src="images/WATER/water_2.jpeg" alt="Трилогия. Дух Воды. Часть третья."></figure>
+      <figure><img src="images/WATER/water_3.jpeg" alt="Трилогия. Дух Воды. Часть третья."></figure>
+      <figure><img src="images/WATER/water_4.jpeg" alt="Трилогия. Дух Воды. Часть третья."></figure>
+      <figure><img src="images/WATER/water_5.jpeg" alt="Трилогия. Дух Воды. Часть третья."></figure>
+      <figure><img src="images/WATER/water_6.jpeg" alt="Трилогия. Дух Воды. Часть третья."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Трилогия. Дух Воды. Часть третья.</h2>
+    <p class="product-description">Флуоресцентное полотно &quot;Дух Воды&quot; завораживает яркими неоновыми оттенками и живописными узорами, создавая эффект парения. Монах, окружённый тропической зеленью, излучает свет и энергию, наполняя пространство гармонией и вдохновением. Это искусство оживляет ваш интерьер, превратив его в источник энергии и света.</p>
+    <p>В НАЛИЧИИ: 5шт.</p>
+    <p>XS - 50x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="baba_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Космическая Мандала Baba Nam Kevalam.">
+      <figure><img src="images/BABA NAM KEVALAM/main.jpeg" alt="Космическая Мандала Baba Nam Kevalam."></figure>
+      <figure><img src="images/BABA NAM KEVALAM/baba_0.jpeg" alt="Космическая Мандала Baba Nam Kevalam."></figure>
+      <figure><img src="images/BABA NAM KEVALAM/baba_1.jpeg" alt="Космическая Мандала Baba Nam Kevalam."></figure>
+      <figure><img src="images/BABA NAM KEVALAM/baba_2.jpeg" alt="Космическая Мандала Baba Nam Kevalam."></figure>
+      <figure><img src="images/BABA NAM KEVALAM/baba_3.jpeg" alt="Космическая Мандала Baba Nam Kevalam."></figure>
+      <figure><img src="images/BABA NAM KEVALAM/baba_4.jpeg" alt="Космическая Мандала Baba Nam Kevalam."></figure>
+      <figure><img src="images/BABA NAM KEVALAM/baba_5.jpeg" alt="Космическая Мандала Baba Nam Kevalam."></figure>
+      <figure><img src="images/BABA NAM KEVALAM/babanam_0.jpeg" alt="Космическая Мандала Baba Nam Kevalam."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Космическая Мандала Baba Nam Kevalam.</h2>
+    <p class="product-description">Мандала, нарисованная под многочасовое непрерывное прослушивания мантры Баба Нам Кевалам. Возможно, именно поэтому полотно без образов стало все таки хитом и таким притягательным для всех. Сколько их было отпечатано и разослано по всему миру в разных форматах. Сейчас осталось только одно 1.5х1.5м Довольно большое для дома и кафе, довольно заметное для кемпинга и фестивалей на свежем воздухе. Это твой последний шанс заиметь его у себя или подарить близкому человеку, который так мечтал о нем.</p>
+    <p>В НАЛИЧИИ: 3шт.</p>
+    <p>XS - 50x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="azte_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Мандала Ацтеков.">
+      <figure><img src="images/AZTEC MANDALA/main.jpg" alt="Мандала Ацтеков."></figure>
+      <figure><img src="images/AZTEC MANDALA/aztec_0.jpg" alt="Мандала Ацтеков."></figure>
+      <figure><img src="images/AZTEC MANDALA/aztec_1.jpg" alt="Мандала Ацтеков."></figure>
+      <figure><img src="images/AZTEC MANDALA/aztec_3.jpg" alt="Мандала Ацтеков."></figure>
+      <figure><img src="images/AZTEC MANDALA/aztec_4.jpg" alt="Мандала Ацтеков."></figure>
+      <figure><img src="images/AZTEC MANDALA/aztec_5.jpg" alt="Мандала Ацтеков."></figure>
+      <figure><img src="images/AZTEC MANDALA/aztec_6.jpg" alt="Мандала Ацтеков."></figure>
+      <figure><img src="images/AZTEC MANDALA/aztec_7.jpg" alt="Мандала Ацтеков."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Мандала Ацтеков.</h2>
+    <p class="product-description">«Мандала Ацтеков» — это яркий сплав древности и современности. Неоновые оттенки, словно вспышки энергии, создают завораживающий ритм, погружая в мир сюрреализма. Каждая линия и форма дышит историей, вызывая желание исследовать свои глубины. Под ультрафиолетом картина словно оживает, наполняя пространство магией и вдохновением.</p>
+    <p>В НАЛИЧИИ: 1шт.</p>
+    <p>XS - 50x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="free_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Волна Свободы.">
+      <figure><img src="images/FREEDOM WAVE/main.jpeg" alt="Волна Свободы."></figure>
+      <figure><img src="images/FREEDOM WAVE/freedom_wave_1.JPG" alt="Волна Свободы."></figure>
+      <figure><img src="images/FREEDOM WAVE/freedom_wave_2.JPG" alt="Волна Свободы."></figure>
+      <figure><img src="images/FREEDOM WAVE/freedom_wave_3.JPG" alt="Волна Свободы."></figure>
+      <figure><img src="images/FREEDOM WAVE/freedom_wave_4.JPG" alt="Волна Свободы."></figure>
+      <figure><img src="images/FREEDOM WAVE/freedom_wave_5.JPG" alt="Волна Свободы."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Волна Свободы.</h2>
+    <p class="product-description">«Волна Свободы» — это яркая симфония синих и золотых оттенков, где каждая линия вибрирует энергией стремления. Ультрафиолетовое свечение добавляет загадку, погружая в мир мечты и независимости.</p>
+    <p>В НАЛИЧИИ: 3шт.</p>
+    <p>XS - 50x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="kali_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Кали Бхайрава Мандала.">
+      <figure><img src="images/KALI BHAIRAV MANDALA/main.jpeg" alt="Кали Бхайрава Мандала."></figure>
+      <figure><img src="images/KALI BHAIRAV MANDALA/kali_bhairav_mandala_1.jpeg" alt="Кали Бхайрава Мандала."></figure>
+      <figure><img src="images/KALI BHAIRAV MANDALA/kali_bhairav_mandala_10.jpeg" alt="Кали Бхайрава Мандала."></figure>
+      <figure><img src="images/KALI BHAIRAV MANDALA/kali_bhairav_mandala_11.jpeg" alt="Кали Бхайрава Мандала."></figure>
+      <figure><img src="images/KALI BHAIRAV MANDALA/kali_bhairav_mandala_12.jpeg" alt="Кали Бхайрава Мандала."></figure>
+      <figure><img src="images/KALI BHAIRAV MANDALA/kali_bhairav_mandala_13.jpeg" alt="Кали Бхайрава Мандала."></figure>
+      <figure><img src="images/KALI BHAIRAV MANDALA/kali_bhairav_mandala_14.jpeg" alt="Кали Бхайрава Мандала."></figure>
+      <figure><img src="images/KALI BHAIRAV MANDALA/kali_bhairav_mandala_15.jpeg" alt="Кали Бхайрава Мандала."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Кали Бхайрава Мандала.</h2>
+    <p class="product-description">Флуоресцентное полотно &quot;Кали Бхайрава Мандала&quot; — это вихрь неоновых оттенков, отражающих внутренний мир. Его динамика и сюрреализм создают уникальное ощущение путешествия в неизведанное, наполняя пространство светом и вдохновением.</p>
+    <p>В НАЛИЧИИ: 1шт.</p>
+    <p>XS - 50x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="kiss_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Поцелуй На Вечеринке.">
+      <figure><img src="images/KISS ON THE RAVE/main.jpg" alt="Поцелуй На Вечеринке."></figure>
+      <figure><img src="images/KISS ON THE RAVE/kiss_0.jpeg" alt="Поцелуй На Вечеринке."></figure>
+      <figure><img src="images/KISS ON THE RAVE/kiss_1.jpeg" alt="Поцелуй На Вечеринке."></figure>
+      <figure><img src="images/KISS ON THE RAVE/kiss_10.jpg" alt="Поцелуй На Вечеринке."></figure>
+      <figure><img src="images/KISS ON THE RAVE/kiss_3.jpeg" alt="Поцелуй На Вечеринке."></figure>
+      <figure><img src="images/KISS ON THE RAVE/kiss_4.jpg" alt="Поцелуй На Вечеринке."></figure>
+      <figure><img src="images/KISS ON THE RAVE/kiss_5.jpg" alt="Поцелуй На Вечеринке."></figure>
+      <figure><img src="images/KISS ON THE RAVE/kiss_6.jpg" alt="Поцелуй На Вечеринке."></figure>
+  </div>
+  <div class="product-info">
+    <h2>Поцелуй На Вечеринке.</h2>
+    <p class="product-description">Полотно &quot;Поцелуй на рейве&quot; — это флуоресцентный вихрь, где неоновые оттенки танцуют в ритме ночи. Сюрреалистичные формы погружают в атмосферу свободы и радости, а ультрафиолетовое свечение создает магическое пространство. Это произведение искусства привнесет в ваш дом энергию незабываемых приключений.</p>
+    <p>В НАЛИЧИИ: 2шт.</p>
+    <p>XS - 50x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+<section class="product-card" id="mand_xs_stc">
+  <div class="product-gallery" aria-label="Фотографии: Mandala Abstract">
+      <figure><img src="images/placeholder.jpg" alt="Mandala Abstract"></figure>
+  </div>
+  <div class="product-info">
+    <h2>Mandala Abstract</h2>
+    <p class="product-description">Абстрактная мандала всего 1ш. распродам за полцены!</p>
+    <p>В НАЛИЧИИ: 1шт.</p>
+    <p>XS - 50x50 - за 1990р. за шт.</p>
+    <a class="payment-button" href="https://donate.stream/anahart">Оплатить</a>
+  </div>
+</section>
+</main>
+<footer class="u-align-center u-clearfix u-container-align-center u-footer u-grey-80 u-footer" id="footer">
+  <div class="u-clearfix u-sheet u-valign-middle-lg u-valign-middle-sm u-valign-middle-xs u-sheet-1">
+
+
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+          pageLanguage: 'ru',
+          includedLanguages: 'ru,en,fr,de,es,pt,ar',
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+        }, 'google_translate_element');
+      }
+    </script>
+
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <!-- LINKS -->
+    <p class="u-small-text u-text u-text-variant u-text-2">
+      <a href="https://anahartlab.github.io/blog.html" class="u-text-palette-1-base">Blog</a>
+      &nbsp;|&nbsp;
+      <a href="https://anahartlab.github.io/radio/" class="u-text-palette-1-base">Radio</a>
+      &nbsp;|&nbsp;
+      <span id="google_translate_element"></span>
+    </p>
+
+    <p class="u-small-text u-text u-text-variant u-text-1">
+      <a class="u-active-none u-border-none u-btn u-button-link u-button-style u-custom-font u-heading-font u-hover-none u-none u-text-palette-1-base u-btn-1"
+        href="https://github.com/anahartlab"
+        title="GitHub Profile Alex Anahart">
+        This site created by Alex Anahart in 2025.
+      </a>
+    </p>
+
+    <div class="u-shape u-shape-svg u-text-palette-1-base u-shape-1">
+      <svg class="u-svg-link" viewBox="0 0 150 160">
+        <use xlink:href="#svg-bbff"></use>
+      </svg>
+
+      <svg class="u-svg-content" id="svg-bbff" viewBox="0 0 150 160">
+        <path d="M150,96.6c0-6.9-3.8-10.1-7.4-11.7c2.9-2.5,4.7-6.3,4.7-10.4c0-7.6-6.1-13.8-13.6-13.8H94.5l2-9.4
+c2.7-12.5,0.9-26.8,0.3-30.9C95.4,10.8,87,0,77.8,0h-0.7c-4.4,0-11.7,2.5-11.7,19.3c0,40.9-18.2,41.4-19.1,41.4l0,0h-2.7v-5.5H0V160
+h43.6v-5.5H120c7.5,0,13.6-6.2,13.6-13.8c0-3.2-1.1-6.2-2.9-8.5c6.3-1.2,11.1-6.8,11.1-13.6c0-3.2-1.1-6.2-2.9-8.5
+C145.2,108.9,150,103.3,150,96.6z"></path>
+      </svg>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>
