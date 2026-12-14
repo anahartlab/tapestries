@@ -14,7 +14,7 @@ INVENTORIES = {
         "groups": [
             ("XS ДО 1990", "data_chuvashia_xs.html", {"XS"}),
             ("S-M до 3450-6450", "data_chuvashia_s_m.html", {"S", "M"}),
-            ("L-XXL от 9990 до 30тр", "data_chuvashia_l_xxl.html", {"L", "XL", "XXL"}),
+            ("L-XXL от 6450 до 29990 включительно", "data_chuvashia_l_xxl.html", {"L", "XL", "XXL"}),
         ],
     },
     "saint": {
@@ -31,6 +31,7 @@ INVENTORIES = {
         "groups": [
             ("XS ДО 1990", "data_moscow_xs.html", {"XS"}),
             ("S-M до 3450-6450", "data_moscow_s_m.html", {"S", "M"}),
+            ("L-XXL от 6450 до 29990 включительно", "data_moscow_l_xxl.html", {"L", "XL", "XXL"}),
         ],
     },
 }
@@ -47,6 +48,9 @@ PAGE_CSS = """
     .menu-grid h1 {
       margin: 0 0 24px;
       text-align: center;
+      font-size: 38px;
+      font-weight: 600;
+      line-height: 1.1;
     }
     .menu-card {
       box-sizing: border-box;
@@ -63,6 +67,8 @@ PAGE_CSS = """
     .menu-card a {
       color: inherit;
       text-decoration: none;
+      font-size: 24px;
+      font-weight: 600;
     }
     .inventory {
       max-width: 1120px;
@@ -96,6 +102,12 @@ PAGE_CSS = """
     }
     .product-info {
       text-align: center;
+    }
+    .product-info h2,
+    .inventory h1 {
+      font-size: 38px;
+      font-weight: 600;
+      line-height: 1.1;
     }
     .product-description {
       text-align: left;
@@ -150,7 +162,7 @@ def make_page(title, content, header, footer):
 def menu_content(title, links):
     cards = "\n".join(
         f"""    <div class="menu-card">
-      <a href="{escape(path)}"><b>{escape(label)}</b></a>
+      <a href="{escape(path)}">{escape(label)}</a>
     </div>"""
         for label, path in links
     )
@@ -298,7 +310,9 @@ def main():
 
         for label, filename, sizes in inventory["groups"]:
             matching_rows = [
-                row for row in rows if row["size"].upper() in sizes
+                row
+                for row in rows
+                if row["size"].upper() in sizes
             ]
             write_page(
                 filename,
