@@ -12,32 +12,35 @@ INVENTORIES = {
         "csv": "DATA_CHUVASHIA.csv",
         "title": "На складе",
         "groups": [
-            ("XS ДО 1990", "data_chuvashia_xs.html", {"XS"}),
-            ("S-M до 3450-6450", "data_chuvashia_s_m.html", {"S", "M"}),
-            ("L-XXL от 6450 до 29990 включительно", "data_chuvashia_l_xxl.html", {"L", "XL", "XXL"}),
+            ("XS до 1990р", "data_chuvashia_xs.html", {"XS"}),
+            ("S-M от 3990 до 5990", "data_chuvashia_s_m.html", {"S", "M"}),
+            ("L-XXL от 6450 до 30тр", "data_chuvashia_l_xxl.html", {"L", "XL", "XXL"}),
         ],
     },
     "saint": {
         "csv": "DATA_SAINT.csv",
         "title": "В Санкт-Петербурге",
         "groups": [
-            ("XS ДО 1990", "data_saint_xs.html", {"XS"}),
-            ("S-M до 3450-6450", "data_saint_s_m.html", {"S", "M"}),
+            ("XS до 1990р", "data_saint_xs.html", {"XS"}),
+            ("S-M от 3990 до 5990", "data_saint_s_m.html", {"S", "M"}),
         ],
     },
     "moscow": {
         "csv": "DATA_MOSCOW.csv",
         "title": "В Москве",
         "groups": [
-            ("XS ДО 1990", "data_moscow_xs.html", {"XS"}),
-            ("S-M до 3450-6450", "data_moscow_s_m.html", {"S", "M"}),
-            ("L-XXL от 6450 до 29990 включительно", "data_moscow_l_xxl.html", {"L", "XL", "XXL"}),
+            ("XS до 1990р", "data_moscow_xs.html", {"XS"}),
+            ("S-M от 3990 до 5990", "data_moscow_s_m.html", {"S", "M"}),
+            ("L-XXL от 6450 до 30тр", "data_moscow_l_xxl.html", {"L", "XL", "XXL"}),
         ],
     },
 }
 
 PAGE_CSS = """
   <style>
+    .u-body {
+      font-family: Roboto, sans-serif;
+    }
     .menu-grid {
       display: flex;
       flex-direction: column;
@@ -45,11 +48,14 @@ PAGE_CSS = """
       gap: 10px;
       padding: 30px 16px;
     }
-    .menu-grid h1 {
+    .menu-grid h1,
+    .product-info h2,
+    .inventory h1 {
       margin: 0 0 24px;
       text-align: center;
-      font-size: 38px;
-      font-weight: 600;
+      font-family: Roboto, sans-serif;
+      font-size: 24px;
+      font-weight: 400;
       line-height: 1.1;
     }
     .menu-card {
@@ -67,8 +73,9 @@ PAGE_CSS = """
     .menu-card a {
       color: inherit;
       text-decoration: none;
-      font-size: 24px;
-      font-weight: 600;
+      font-family: Roboto, sans-serif;
+      font-size: 14px;
+      font-weight: 400;
     }
     .inventory {
       max-width: 1120px;
@@ -103,11 +110,11 @@ PAGE_CSS = """
     .product-info {
       text-align: center;
     }
-    .product-info h2,
-    .inventory h1 {
-      font-size: 38px;
-      font-weight: 600;
-      line-height: 1.1;
+    .product-info p,
+    .payment-button {
+      font-family: Roboto, sans-serif;
+      font-size: 14px;
+      font-weight: 400;
     }
     .product-description {
       text-align: left;
@@ -145,6 +152,7 @@ def make_page(title, content, header, footer):
   <title>{escape(title)} — ANAHART</title>
   <link href="nicepage.css" media="screen" rel="stylesheet">
   <link href="index.css" media="screen" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700" rel="stylesheet">
   <script class="u-script" defer src="jquery.js" type="text/javascript"></script>
   <script class="u-script" defer src="nicepage.js" type="text/javascript"></script>
   <link href="images/favicon.jpeg" rel="icon">
